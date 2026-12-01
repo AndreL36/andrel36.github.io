@@ -24,13 +24,13 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
-  pronouns         : # example: "she/her"  
+  name             : "Andre Lam"
+  pronouns         : "he/him"  
   bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  location         : "Boston, MA"
+  employer         : "Boston University"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "andrelam@gmail.com" 
 
   # Academic websites
   academia         : # URL
