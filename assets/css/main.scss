@@ -60,7 +60,7 @@
 .archive img {
   display: block;
   margin: 1.25em auto 0.5em auto;
-  max-height: 340px;
+  max-height: 440px;
   width: auto;
   max-width: 100%;
   border-radius: 6px;
@@ -69,8 +69,8 @@
 .archive video {
   display: block;
   margin: 1.25em auto 0.5em auto;
-  max-width: 680px;
-  max-height: 400px;
+  max-width: 760px;
+  max-height: 460px;
   width: 100%;
   border-radius: 6px;
 }
@@ -88,7 +88,7 @@
 .media-row img {
   display: block;
   margin: 0;
-  max-height: 280px;
+  max-height: 380px;
   max-width: 48%;
   width: auto;
   object-fit: contain;
@@ -108,4 +108,3 @@
     max-width: 100%;
   }
 }
-
