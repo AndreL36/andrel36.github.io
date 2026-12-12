@@ -35,4 +35,60 @@
     "layout/page",
     "layout/archive",
     "layout/sidebar"
+   
+   /* Custom layout widening and compact project media sizing */
+@media (min-width: 1024px) {
+  #main,
+  .masthead__inner-wrap {
+    max-width: 95%;
+  }
+
+  .sidebar {
+    width: 210px;
+    margin-right: 2rem;
+  }
+
+  .archive,
+  .page {
+    width: calc(100% - 250px);
+    float: right;
+  }
+}
+
+.archive img {
+  max-height: 320px;
+  width: auto;
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+.archive video {
+  max-width: 680px;
+  max-height: 400px;
+  width: 100%;
+  display: block;
+  margin: 1.25em auto 0.5em auto;
+  border-radius: 6px;
+}
+
+.media-row {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  margin: 1.25em 0 0.5em 0;
+}
+
+.media-row img {
+  max-height: 280px;
+  max-width: 48%;
+  object-fit: contain;
+}
+
+@media (max-width: 768px) {
+  .media-row img {
+    max-width: 100%;
+  }
+}
 ;
