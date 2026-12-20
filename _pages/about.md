@@ -6,45 +6,68 @@ author_profile: true
 ---
 
 <style>
-  /* Native Dark Mode theme overrides */
+  /* === EASY COLOR CONTROLS (Change hex codes here anytime) === */
   :root {
-    --bg-page: #0F172A;
-    --bg-card: #1E293B;
-    --border-card: #334155;
-    --text-primary: #F8FAFC;
-    --text-secondary: #CBD5E1;
-    --text-muted: #94A3B8;
-    --accent-blue: #38BDF8;
+    --bg-page: #0F172A;        /* Main page background */
+    --bg-nav: #0B1120;         /* Top navbar & footer background */
+    --bg-card: #1E293B;        /* Project & skill cards */
+    --border-card: #334155;    /* Card & divider borders */
+    --text-primary: #F8FAFC;   /* Headings */
+    --text-secondary: #CBD5E1; /* Body text */
+    --text-muted: #94A3B8;     /* Tag text */
+    --accent-blue: #38BDF8;    /* Links */
     --accent-blue-hover: #7DD3FC;
     --badge-me360-bg: #1E3A8A;
-    --badge-me360-text: #60A5FA;
+    --badge-me360-text: #93C5FD;
     --badge-wip-bg: #78350F;
     --badge-wip-text: #FDE047;
     --tag-bg: #0F172A;
-    --tag-text: #94A3B8;
-    --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
-    --card-hover-shadow: 0 10px 20px -3px rgba(0, 0, 0, 0.45), 0 0 0 1px #38BDF830;
+    --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.35), 0 2px 4px -1px rgba(0, 0, 0, 0.25);
+    --card-hover-shadow: 0 10px 20px -3px rgba(0, 0, 0, 0.5), 0 0 0 1px #38BDF840;
   }
 
-  /* Force dark background for content area if template attempts light fallback */
+  /* Override Academic Pages' flat gray background across the whole page */
+  html, body, #main, .initial-content {
+    background-color: var(--bg-page) !important;
+    color: var(--text-secondary) !important;
+  }
+  .masthead, .masthead__inner-wrap, .greedy-nav, .greedy-nav .visible-links, .page__footer {
+    background-color: var(--bg-nav) !important;
+    border-color: var(--border-card) !important;
+  }
+  .greedy-nav a, .page__title, .author__name {
+    color: var(--text-primary) !important;
+  }
+  .greedy-nav a:hover {
+    color: var(--accent-blue) !important;
+  }
+  .author__bio, .author__urls a {
+    color: var(--text-secondary) !important;
+  }
   .page__content {
     color: var(--text-secondary) !important;
   }
 
+  /* Intro & Unbroken Highlight Pill */
   .intro-text {
     font-size: 1.15rem;
-    line-height: 1.6;
+    line-height: 1.7;
     color: var(--text-secondary);
     margin-bottom: 2rem;
   }
   .highlight-tag {
+    display: inline-block;
+    white-space: nowrap; /* Keeps "Summer 2027 Internship" on one line */
     background: #0284C7;
     color: #F8FAFC;
     border: 1px solid #38BDF8;
-    padding: 0.25rem 0.6rem;
+    padding: 0.1rem 0.55rem;
     border-radius: 6px;
     font-weight: 600;
+    line-height: 1.4;
   }
+
+  /* Section Headings */
   .section-title {
     font-size: 1.55rem;
     font-weight: 700;
@@ -54,6 +77,8 @@ author_profile: true
     margin-top: 2.5rem;
     margin-bottom: 1.25rem;
   }
+
+  /* Project Cards */
   .project-card {
     background: var(--bg-card);
     border: 1px solid var(--border-card);
@@ -86,7 +111,7 @@ author_profile: true
   }
   .badge-me360 { background: var(--badge-me360-bg); color: var(--badge-me360-text); }
   .badge-wip { background: var(--badge-wip-bg); color: var(--badge-wip-text); }
-  
+
   .project-title {
     font-size: 1.25rem;
     font-weight: 700;
@@ -116,7 +141,7 @@ author_profile: true
   .tag-pill {
     font-size: 0.75rem;
     background: var(--tag-bg);
-    color: var(--tag-text);
+    color: var(--text-muted);
     padding: 0.18rem 0.55rem;
     border-radius: 4px;
     font-weight: 500;
@@ -136,19 +161,6 @@ author_profile: true
   .project-link:hover {
     color: var(--accent-blue-hover) !important;
     text-decoration: underline !important;
-  }
-  .project-thumb {
-    width: 140px;
-    height: 95px;
-    object-fit: cover;
-    border-radius: 8px;
-    border: 1px solid var(--border-card);
-    flex-shrink: 0;
-    align-self: center;
-  }
-  @media (max-width: 640px) {
-    .project-card { flex-direction: column; }
-    .project-thumb { width: 100%; height: 160px; order: -1; }
   }
 
   /* Skills Grid */
@@ -200,7 +212,7 @@ author_profile: true
 <div class="project-card">
   <div class="project-content">
     <span class="project-badge badge-me360">ME 360 | Mechatronics & Control</span>
-    <h3 class="project-title"><a href="/me360/#1-closed-loop-motor-speed-control-unstable-load-transport-cart">1. Unstable-Load Transport Cart</a></h3>
+    <h3 class="project-title"><a href="/me360/#cart">1. Unstable-Load Transport Cart</a></h3>
     <div class="project-summary">Analytical tip-over modeling, SolidWorks Motion simulation, and closed-loop Arduino speed control for an unfastened 1-foot vertical load.</div>
     <div class="tag-container">
       <span class="tag-pill">SolidWorks Motion</span>
@@ -210,7 +222,7 @@ author_profile: true
       <span class="tag-pill">Prototype Testing</span>
     </div>
     <div>
-      <a href="/me360/#1-closed-loop-motor-speed-control-unstable-load-transport-cart" class="project-link">View Full Project & Video &rarr;</a>
+      <a href="/me360/#cart" class="project-link">View Full Project & Video &rarr;</a>
     </div>
   </div>
 </div>
@@ -219,7 +231,7 @@ author_profile: true
 <div class="project-card">
   <div class="project-content">
     <span class="project-badge badge-me360">ME 360 | Electromechanical System</span>
-    <h3 class="project-title"><a href="/me360/#2-25-dof-automated-checkers-gantry">2. 2.5 DOF Automated Checkers Gantry</a></h3>
+    <h3 class="project-title"><a href="/me360/#gantry">2. 2.5 DOF Automated Checkers Gantry</a></h3>
     <div class="project-summary">Modular aluminum-extrusion frame, belt-driven X-Y stages, and a 3D-printed rack-and-pinion Z-axis end effector for checkers piece relocation.</div>
     <div class="tag-container">
       <span class="tag-pill">20x20 Extrusion</span>
@@ -229,7 +241,7 @@ author_profile: true
       <span class="tag-pill">Arduino</span>
     </div>
     <div>
-      <a href="/me360/#2-25-dof-automated-checkers-gantry" class="project-link">View Full Project & Video &rarr;</a>
+      <a href="/me360/#gantry" class="project-link">View Full Project & Video &rarr;</a>
     </div>
   </div>
 </div>
@@ -238,7 +250,7 @@ author_profile: true
 <div class="project-card">
   <div class="project-content">
     <span class="project-badge badge-me360">ME 360 | Kinematics & Linkage Synthesis</span>
-    <h3 class="project-title"><a href="/me360/#3-iso-shipping-container-door-linkage">3. ISO Shipping Container Door Linkage</a></h3>
+    <h3 class="project-title"><a href="/me360/#linkage">3. ISO Shipping Container Door Linkage</a></h3>
     <div class="project-summary">Two-position kinematic synthesis and collision-free four-bar linkage modeled in SolidWorks for an 8 ft rear door.</div>
     <div class="tag-container">
       <span class="tag-pill">Math Illustrations</span>
@@ -247,7 +259,7 @@ author_profile: true
       <span class="tag-pill">Geometric Synthesis</span>
     </div>
     <div>
-      <a href="/me360/#3-iso-shipping-container-door-linkage" class="project-link">View Full Project & Simulation &rarr;</a>
+      <a href="/me360/#linkage" class="project-link">View Full Project & Simulation &rarr;</a>
     </div>
   </div>
 </div>
@@ -265,7 +277,7 @@ author_profile: true
       <span class="tag-pill">ESP32</span>
       <span class="tag-pill">Bench Testing</span>
     </div>
-    <span class="project-link">In Progress (Started Summer 2025) &middot; Bench Testing &rarr;</span>
+    <span class="project-link">In Progress (Started Summer 2025) &middot; Bench Testing</span>
   </div>
 </div>
 
@@ -281,7 +293,7 @@ author_profile: true
       <span class="skill-pill">Modular Joinery</span>
     </div>
   </div>
-  
+
   <div class="skill-category-card">
     <div class="skill-header">🏭 Fabrication & Testing</div>
     <div class="skill-pills">
