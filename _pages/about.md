@@ -20,7 +20,7 @@ Check out my **[Design Projects (ME 360)](/me360/)** page for completed electrom
 *Bench integration of our custom 3D-printed quadcopter frame, brushless drivetrain, FPV camera, and flight controller stack (propellers removed for testing).*
 
 * **Goal:** Design and build a custom FPV drone and handheld controller from scratch with two teammates.
-* **Current State:** Hardware prototype assembled and powered on over USB; custom ESP-32 / ExpressLRS controller housing in progress (started Summer [2026]).
+* **Current State:** Hardware prototype assembled and powered on over USB; custom ESP-32 / ExpressLRS controller housing in progress (started Summer 2026).
 * **Next Iteration:** Finalize the wireless controller-to-drone link, tidy wire routing, close the controller enclosure, and begin flight-stability testing.
 
 ### Skills & Engineering Tools
