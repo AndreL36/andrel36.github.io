@@ -15,6 +15,14 @@ Check out my **[Design Projects (ME 360)](/me360/)** page for completed electrom
 * **2.5 DOF Automated Checkers Gantry:** Modular aluminum-extrusion frame, belt-driven X-Y stages, and a 3D-printed rack-and-pinion Z-axis end effector.
 * **ISO Shipping Container Door Linkage:** Two-position kinematic synthesis and collision-free four-bar linkage modeled in SolidWorks.
 
+### Current Project: Custom FPV Drone (In Progress)
+![Custom 3D-printed FPV drone prototype powered on during bench testing](/images/FPVDronePrototype.jpg)
+*Bench integration of our custom 3D-printed quadcopter frame, brushless drivetrain, FPV camera, and flight controller stack (propellers removed for testing).*
+
+* **Goal:** Design and build a custom FPV drone and handheld controller from scratch with two teammates.
+* **Current State:** Hardware prototype assembled and powered on over USB; custom ESP-32 / ExpressLRS controller housing in progress (started Summer [2026]).
+* **Next Iteration:** Finalize the wireless controller-to-drone link, tidy wire routing, close the controller enclosure, and begin flight-stability testing.
+
 ### Skills & Engineering Tools
 * **CAD & Design:** SolidWorks (assemblies & motion simulation), Fusion 360, AutoCAD, modular & fastener-free joinery design
 * **Fabrication & Testing:** 3D printing & rapid prototyping, laser cutting, soldering, shop tools (band saw, miter saw, drill press), XRF non-destructive testing
