@@ -6,61 +6,31 @@ author_profile: true
 ---
 
 <style>
-  /* Base Variables - Light Mode Default */
+  /* Native Dark Mode theme overrides */
   :root {
-    --bg-card: #FFFFFF;
-    --border-card: #E2E8F0;
-    --text-primary: #1A202C;
-    --text-secondary: #4A5568;
-    --text-accent: #2B6CB0;
-    --link-color: #2B6CB0;
-    --link-hover: #1A365D;
-    --badge-me360-bg: #EBF8FF;
-    --badge-me360-text: #2B6CB0;
-    --badge-wip-bg: #FEFCBF;
-    --badge-wip-text: #744210;
-    --tag-bg: #EDF2F7;
-    --tag-text: #4A5568;
-    --skill-card-bg: #F8FAFC;
-    --skill-pill-bg: #FFFFFF;
-    --skill-pill-border: #E2E8F0;
-    --section-border: #E2E8F0;
-    --intro-highlight-bg: #EBF8FF;
-    --intro-highlight-text: #2B6CB0;
-    --intro-highlight-border: #BEE3F8;
-    --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
-    --card-hover-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08);
+    --bg-page: #0F172A;
+    --bg-card: #1E293B;
+    --border-card: #334155;
+    --text-primary: #F8FAFC;
+    --text-secondary: #CBD5E1;
+    --text-muted: #94A3B8;
+    --accent-blue: #38BDF8;
+    --accent-blue-hover: #7DD3FC;
+    --badge-me360-bg: #1E3A8A;
+    --badge-me360-text: #60A5FA;
+    --badge-wip-bg: #78350F;
+    --badge-wip-text: #FDE047;
+    --tag-bg: #0F172A;
+    --tag-text: #94A3B8;
+    --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+    --card-hover-shadow: 0 10px 20px -3px rgba(0, 0, 0, 0.45), 0 0 0 1px #38BDF830;
   }
 
-  /* Dark Mode Variables - Automatically applied based on user preference / theme */
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg-card: #1E293B;
-      --border-card: #334155;
-      --text-primary: #F8FAFC;
-      --text-secondary: #CBD5E1;
-      --text-accent: #60A5FA;
-      --link-color: #60A5FA;
-      --link-hover: #93C5FD;
-      --badge-me360-bg: #1E3A8A;
-      --badge-me360-text: #93C5FD;
-      --badge-wip-bg: #78350F;
-      --badge-wip-text: #FDE047;
-      --tag-bg: #334155;
-      --tag-text: #E2E8F0;
-      --skill-card-bg: #0F172A;
-      --skill-pill-bg: #1E293B;
-      --skill-pill-border: #334155;
-      --section-border: #334155;
-      --intro-highlight-bg: #1E3A8A;
-      --intro-highlight-text: #93C5FD;
-      --intro-highlight-border: #2563EB;
-      --card-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
-      --card-hover-shadow: 0 10px 20px -3px rgba(0, 0, 0, 0.45), 0 0 0 1px #3B82F640;
-    }
+  /* Force dark background for content area if template attempts light fallback */
+  .page__content {
+    color: var(--text-secondary) !important;
   }
 
-  /* Custom Styles */
   .intro-text {
     font-size: 1.15rem;
     line-height: 1.6;
@@ -68,9 +38,9 @@ author_profile: true
     margin-bottom: 2rem;
   }
   .highlight-tag {
-    background: var(--intro-highlight-bg);
-    color: var(--intro-highlight-text);
-    border: 1px solid var(--intro-highlight-border);
+    background: #0284C7;
+    color: #F8FAFC;
+    border: 1px solid #38BDF8;
     padding: 0.25rem 0.6rem;
     border-radius: 6px;
     font-weight: 600;
@@ -79,7 +49,7 @@ author_profile: true
     font-size: 1.55rem;
     font-weight: 700;
     color: var(--text-primary);
-    border-bottom: 2px solid var(--section-border);
+    border-bottom: 2px solid var(--border-card);
     padding-bottom: 0.5rem;
     margin-top: 2.5rem;
     margin-bottom: 1.25rem;
@@ -95,7 +65,6 @@ author_profile: true
     display: flex;
     gap: 1.25rem;
     align-items: flex-start;
-    text-decoration: none !important;
   }
   .project-card:hover {
     transform: translateY(-2px);
@@ -121,17 +90,16 @@ author_profile: true
   .project-title {
     font-size: 1.25rem;
     font-weight: 700;
-    color: var(--text-primary);
     margin-top: 0;
     margin-bottom: 0.45rem;
   }
   .project-title a {
-    color: var(--text-primary);
-    text-decoration: none;
+    color: var(--text-primary) !important;
+    text-decoration: none !important;
     transition: color 0.15s ease;
   }
-  .project-card:hover .project-title a {
-    color: var(--link-color);
+  .project-title a:hover {
+    color: var(--accent-blue) !important;
   }
   .project-summary {
     font-size: 0.95rem;
@@ -152,19 +120,22 @@ author_profile: true
     padding: 0.18rem 0.55rem;
     border-radius: 4px;
     font-weight: 500;
+    border: 1px solid var(--border-card);
   }
   .project-link {
     font-size: 0.88rem;
     font-weight: 600;
-    color: var(--link-color);
-    display: flex;
+    color: var(--accent-blue) !important;
+    text-decoration: none !important;
+    display: inline-flex;
     align-items: center;
     gap: 0.25rem;
     transition: color 0.15s ease;
+    margin-top: 0.25rem;
   }
-  .project-card:hover .project-link {
-    color: var(--link-hover);
-    text-decoration: underline;
+  .project-link:hover {
+    color: var(--accent-blue-hover) !important;
+    text-decoration: underline !important;
   }
   .project-thumb {
     width: 140px;
@@ -188,7 +159,7 @@ author_profile: true
     margin-top: 1rem;
   }
   .skill-category-card {
-    background: var(--skill-card-bg);
+    background: var(--bg-card);
     border: 1px solid var(--border-card);
     border-radius: 12px;
     padding: 1.25rem;
@@ -210,9 +181,9 @@ author_profile: true
   }
   .skill-pill {
     font-size: 0.8rem;
-    background: var(--skill-pill-bg);
+    background: var(--tag-bg);
     color: var(--text-secondary);
-    border: 1px solid var(--skill-pill-border);
+    border: 1px solid var(--border-card);
     padding: 0.25rem 0.55rem;
     border-radius: 6px;
     font-weight: 500;
@@ -226,10 +197,10 @@ author_profile: true
 <h2 class="section-title">Featured Work</h2>
 
 <!-- Project 1 Card -->
-<a href="/me360/#1-closed-loop-motor-speed-control-unstable-load-transport-cart" class="project-card">
+<div class="project-card">
   <div class="project-content">
     <span class="project-badge badge-me360">ME 360 | Mechatronics & Control</span>
-    <h3 class="project-title">1. Unstable-Load Transport Cart</h3>
+    <h3 class="project-title"><a href="/me360/#1-closed-loop-motor-speed-control-unstable-load-transport-cart">1. Unstable-Load Transport Cart</a></h3>
     <div class="project-summary">Analytical tip-over modeling, SolidWorks Motion simulation, and closed-loop Arduino speed control for an unfastened 1-foot vertical load.</div>
     <div class="tag-container">
       <span class="tag-pill">SolidWorks Motion</span>
@@ -238,15 +209,17 @@ author_profile: true
       <span class="tag-pill">12V DC Gear Motor</span>
       <span class="tag-pill">Prototype Testing</span>
     </div>
-    <span class="project-link">View Full Project & Video &rarr;</span>
+    <div>
+      <a href="/me360/#1-closed-loop-motor-speed-control-unstable-load-transport-cart" class="project-link">View Full Project & Video &rarr;</a>
+    </div>
   </div>
-</a>
+</div>
 
 <!-- Project 2 Card -->
-<a href="/me360/#2-25-dof-automated-checkers-gantry" class="project-card">
+<div class="project-card">
   <div class="project-content">
     <span class="project-badge badge-me360">ME 360 | Electromechanical System</span>
-    <h3 class="project-title">2. 2.5 DOF Automated Checkers Gantry</h3>
+    <h3 class="project-title"><a href="/me360/#2-25-dof-automated-checkers-gantry">2. 2.5 DOF Automated Checkers Gantry</a></h3>
     <div class="project-summary">Modular aluminum-extrusion frame, belt-driven X-Y stages, and a 3D-printed rack-and-pinion Z-axis end effector for checkers piece relocation.</div>
     <div class="tag-container">
       <span class="tag-pill">20x20 Extrusion</span>
@@ -255,15 +228,17 @@ author_profile: true
       <span class="tag-pill">3D Printing</span>
       <span class="tag-pill">Arduino</span>
     </div>
-    <span class="project-link">View Full Project & Video &rarr;</span>
+    <div>
+      <a href="/me360/#2-25-dof-automated-checkers-gantry" class="project-link">View Full Project & Video &rarr;</a>
+    </div>
   </div>
-</a>
+</div>
 
 <!-- Project 3 Card -->
-<a href="/me360/#3-iso-shipping-container-door-linkage" class="project-card">
+<div class="project-card">
   <div class="project-content">
     <span class="project-badge badge-me360">ME 360 | Kinematics & Linkage Synthesis</span>
-    <h3 class="project-title">3. ISO Shipping Container Door Linkage</h3>
+    <h3 class="project-title"><a href="/me360/#3-iso-shipping-container-door-linkage">3. ISO Shipping Container Door Linkage</a></h3>
     <div class="project-summary">Two-position kinematic synthesis and collision-free four-bar linkage modeled in SolidWorks for an 8 ft rear door.</div>
     <div class="tag-container">
       <span class="tag-pill">Math Illustrations</span>
@@ -271,11 +246,13 @@ author_profile: true
       <span class="tag-pill">SolidWorks Assembly</span>
       <span class="tag-pill">Geometric Synthesis</span>
     </div>
-    <span class="project-link">View Full Project & Simulation &rarr;</span>
+    <div>
+      <a href="/me360/#3-iso-shipping-container-door-linkage" class="project-link">View Full Project & Simulation &rarr;</a>
+    </div>
   </div>
-</a>
+</div>
 
-<!-- Project 4 (WIP FPV Drone Card) -->
+<!-- Project 4 Card (WIP FPV Drone) -->
 <div class="project-card">
   <div class="project-content">
     <span class="project-badge badge-wip">Personal Project | In Progress</span>
