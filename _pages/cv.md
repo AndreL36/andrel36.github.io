@@ -1,64 +1,15 @@
 ---
 layout: archive
-title: "CV"
+title: "Resume"
 permalink: /cv/
 author_profile: true
-redirect_from:
-  - /resume
 ---
 
-{% include base_path %}
+<p style="margin-bottom: 1rem;">
+  <a href="/files/Andre_Lam_Resume_2027.pdf" download style="display: inline-block; padding: 0.5rem 1rem; margin-right: 0.5rem; background-color: #2f7d95; color: #ffffff; text-decoration: none; border-radius: 4px; font-weight: 600;">Download PDF</a>
+  <a href="/files/Andre_Lam_Resume_2027.pdf" target="_blank" rel="noopener" style="display: inline-block; padding: 0.5rem 1rem; border: 1px solid #888; border-radius: 4px; text-decoration: none;">Open in New Tab</a>
+</p>
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
-
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
-
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
-
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+<object data="/files/Andre_Lam_Resume_2027.pdf" type="application/pdf" width="100%" height="900px" style="border: 1px solid #ccc; border-radius: 4px;">
+  <p>Your browser can't display an embedded PDF preview here. You can <a href="/files/Andre_Lam_Resume_2027.pdf" download>download my resume (PDF)</a> or <a href="/files/Andre_Lam_Resume_2027.pdf" target="_blank" rel="noopener">open it directly</a>.</p>
+</object>
